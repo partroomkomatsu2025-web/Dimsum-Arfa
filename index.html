@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjualan Dimsum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Penjualan Dimsum</h1>
+        <div class="product">
+            <h2>Dimsum S (2 pcs) - Rp10.000</h2>
+            <button class="decrease" data-product="dimsumS">-</button>
+            <span id="dimsumS">0</span>
+            <button class="increase" data-product="dimsumS">+</button>
+        </div>
+
+        <div class="product">
+            <h2>Dimsum L (4 pcs) - Rp20.000</h2>
+            <button class="decrease" data-product="dimsumL">-</button>
+            <span id="dimsumL">0</span>
+            <button class="increase" data-product="dimsumL">+</button>
+        </div>
+
+        <div class="product">
+            <h2>Dimsum XL (6 pcs) - Rp28.000</h2>
+            <button class="decrease" data-product="dimsumXL">-</button>
+            <span id="dimsumXL">0</span>
+            <button class="increase" data-product="dimsumXL">+</button>
+        </div>
+
+        <h3>Total Pesanan: <span id="total">Rp0</span></h3>
+
+        <button id="checkout">Checkout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
